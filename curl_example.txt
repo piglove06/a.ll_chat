@@ -1,0 +1,8 @@
+curl --url ^"https://all.adot.ai/api/v1/events?agent_id=b2c_core_agent^" ^
+  -H ^"accept: text/event-stream^" ^
+  -H ^"content-type: application/json^" ^
+  -b ^"DEVICE_SERIAL_NUMBER=EXAMPLE_DEVICE_VALUE; SESSION=EXAMPLE_SESSION_VALUE; CSRF=EXAMPLE_CSRF_VALUE^" ^
+  -H ^"origin: https://all.adot.ai^" ^
+  -H ^"referer: https://all.adot.ai/modu/chat/00000000-0000-0000-0000-000000000000^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^)^" ^
+  --data-raw ^"^{^\^"dialog_id^\^":^\^"00000000000000000000000000000000^\^",^\^"metadata^\^":^{^\^"conversation_id^\^":^\^"00000000-0000-0000-0000-000000000000^\^",^\^"agent_id^\^":^\^"b2c_core_agent^\^"^},^\^"message^\^":^{^\^"role^\^":^\^"user^\^",^\^"content^\^":^[^{^\^"type^\^":^\^"text^\^",^\^"text^\^":^\^"hello^\^"^}^]^}^}^"
